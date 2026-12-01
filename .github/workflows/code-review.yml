@@ -178,14 +178,20 @@ jobs:
             in normal use or with data this kind of site plausibly holds. A
             failure that needs an unlikely input, a race, a misconfiguration or
             another plugin misbehaving is not worth the author's time: leave it
-            out, or at most add a one-line optional note when the fix is
-            trivial. Performance, style and inconsistencies that return correct
-            data go in the body as optional notes.
+            out. In documentation, a statement that contradicts the code blocks
+            only when following it would break something, damage data or send
+            something to customers; any other inaccuracy is an optional note.
 
-            Account for every finding the skill reported. Each one ends up
-            blocking, optional, or in a short "Checked and dropped" list at the
-            end of the body with the reason in a few words. A finding that
-            disappears without one of those three has been approved unread.
+            Optional notes cost the author a read, and usually another push
+            and another review, so keep them rare: at most three, each
+            something that will plausibly cause a real problem later. Leave
+            out style, formatting, wording, small performance gains, missing
+            test coverage, and anything this PR did not introduce. On a
+            re-review, raise no new optional note about code that has not
+            changed since the commit your last review was written against.
+            Findings you drop are not listed anywhere. A finding that would
+            not block the merge on its own does not become blocking because
+            the notes are full: it is a note or nothing.
 
             Then check:
             - Adherence to the written conventions (see below)
