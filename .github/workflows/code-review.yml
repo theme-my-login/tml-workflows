@@ -386,6 +386,7 @@ jobs:
             only `gh pr review ...` itself is permitted, so anything else is
             denied outright and the review never gets recorded.
           claude_args: |
+            --model claude-opus-5-5
             --add-dir "${{ runner.temp }}/conventions"
             --allowedTools "mcp__github_inline_comment__create_inline_comment,Write,Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*),Bash(gh pr review:*),Bash(gh api:*),Bash(git log:*),Bash(git show:*),Bash(git blame:*),Bash(git diff:*),Bash(git grep:*),Bash(git ls-files:*)"
 
