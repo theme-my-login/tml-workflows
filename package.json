@@ -13,6 +13,6 @@
     "esbuild": "^0.25.11",
     "postcss": "^8.5.6",
     "postcss-nested": "^8.0.1",
-    "svgo": "^4.0.0"
+    "svgo": "^4.1.0"
   }
 }
